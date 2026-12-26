@@ -1,1 +1,2 @@
-# Image-recognition-with-IBM-Cloud-Visual-Recognition_au714521104021
+# -Image-recognition-with-IBM-Cloud-Visual-Recognition
+ Image-recognition-with-IBM-Cloud-Visual-Recognition
